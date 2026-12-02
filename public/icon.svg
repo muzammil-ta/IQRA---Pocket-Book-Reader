@@ -1,10 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
-  <rect x="116" y="96" width="280" height="320" rx="28" fill="#FAF9F6"/>
-  <rect x="116" y="96" width="44" height="320" rx="12" fill="#E4E4E7"/>
-  <path d="M292 96H348V232L320 206L292 232V96Z" fill="#1D4ED8"/>
-  <rect x="192" y="176" width="76" height="16" rx="8" fill="#18181B" fill-opacity="0.22"/>
-  <rect x="192" y="216" width="140" height="16" rx="8" fill="#18181B" fill-opacity="0.16"/>
-  <rect x="192" y="256" width="140" height="16" rx="8" fill="#18181B" fill-opacity="0.16"/>
-  <rect x="192" y="296" width="104" height="16" rx="8" fill="#18181B" fill-opacity="0.16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13203B"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#274073" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#09101E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shelfWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A66E43"/>
+      <stop offset="35%" stop-color="#7C4D2B"/>
+      <stop offset="100%" stop-color="#4A2B16"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCE39D"/>
+      <stop offset="48%" stop-color="#DFA84B"/>
+      <stop offset="100%" stop-color="#B07A22"/>
+    </linearGradient>
+    <linearGradient id="bookEmerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#149A8E"/>
+      <stop offset="28%" stop-color="#0D7A71"/>
+      <stop offset="100%" stop-color="#084E48"/>
+    </linearGradient>
+    <linearGradient id="bookIvory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="35%" stop-color="#F2EAD9"/>
+      <stop offset="100%" stop-color="#D6C9B0"/>
+    </linearGradient>
+    <linearGradient id="bookSapphire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B6EE8"/>
+      <stop offset="28%" stop-color="#1E46B8"/>
+      <stop offset="100%" stop-color="#112A75"/>
+    </linearGradient>
+    <linearGradient id="bookBurgundy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BA2B53"/>
+      <stop offset="30%" stop-color="#8C183A"/>
+      <stop offset="100%" stop-color="#580C22"/>
+    </linearGradient>
+    <linearGradient id="ribbonGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE08D"/>
+      <stop offset="45%" stop-color="#E5A93B"/>
+      <stop offset="100%" stop-color="#B7791F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Midnight Background -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" fill="url(#ambientGlow)"/>
+
+  <!-- Subtle Recessed Bookshelf Arch / Frame -->
+  <rect x="74" y="88" width="364" height="336" rx="28" fill="none" stroke="#DFA84B" stroke-opacity="0.22" stroke-width="3"/>
+
+  <!-- Bookshelf Side Pillars -->
+  <rect x="92" y="122" width="12" height="242" rx="4" fill="#5D371D"/>
+  <rect x="408" y="122" width="12" height="242" rx="4" fill="#5D371D"/>
+
+  <!-- Book 1: Emerald Hardcover -->
+  <g>
+    <rect x="118" y="150" width="48" height="194" rx="6" fill="url(#bookEmerald)"/>
+    <rect x="122" y="172" width="40" height="5" rx="2" fill="url(#goldFoil)"/>
+    <rect x="122" y="183" width="40" height="3" rx="1.5" fill="url(#goldFoil)" opacity="0.8"/>
+    <rect x="122" y="314" width="40" height="5" rx="2" fill="url(#goldFoil)"/>
+  </g>
+
+  <!-- Book 2: Ivory Parchment Edition -->
+  <g>
+    <rect x="172" y="168" width="48" height="176" rx="6" fill="url(#bookIvory)"/>
+    <rect x="176" y="190" width="40" height="5" rx="2" fill="url(#goldFoil)"/>
+    <rect x="176" y="314" width="40" height="4" rx="2" fill="url(#goldFoil)"/>
+    <rect x="188" y="216" width="16" height="42" rx="3" fill="#B07A22" opacity="0.22"/>
+  </g>
+
+  <!-- Book 3: Royal Sapphire Hero Volume -->
+  <g>
+    <rect x="226" y="128" width="56" height="216" rx="7" fill="url(#bookSapphire)"/>
+    <rect x="232" y="152" width="44" height="6" rx="2" fill="url(#goldFoil)"/>
+    <rect x="232" y="164" width="44" height="3" rx="1.5" fill="url(#goldFoil)" opacity="0.85"/>
+    <!-- Diamond Crest -->
+    <polygon points="254,202 266,220 254,238 242,220" fill="url(#goldFoil)"/>
+    <rect x="232" y="312" width="44" height="6" rx="2" fill="url(#goldFoil)"/>
+  </g>
+
+  <!-- Book 4: Leaning Burgundy Volume -->
+  <g transform="rotate(-14 294 344)">
+    <rect x="294" y="158" width="46" height="186" rx="6" fill="url(#bookBurgundy)"/>
+    <rect x="298" y="182" width="38" height="5" rx="2" fill="url(#goldFoil)"/>
+    <rect x="298" y="314" width="38" height="5" rx="2" fill="url(#goldFoil)"/>
+  </g>
+
+  <!-- Bookshelf Horizontal Plank -->
+  <rect x="86" y="344" width="340" height="24" rx="7" fill="url(#shelfWood)"/>
+  <rect x="86" y="344" width="340" height="4" rx="2" fill="url(#goldFoil)"/>
+  <rect x="104" y="368" width="304" height="5" rx="2" fill="#05080F" opacity="0.55"/>
+
+  <!-- Bookmark Tag Shadow on Shelf -->
+  <path d="M242 344 H274 V428 L258 408 L242 428 Z" fill="#04070D" opacity="0.45"/>
+
+  <!-- Premium Gold Bookmark Tag Draping Over Shelf -->
+  <path d="M238 332 H270 V424 L254 402 L238 424 Z" fill="url(#ribbonGold)"/>
+  <path d="M242 336 H266 V415 L254 398 L242 415 Z" fill="none" stroke="#FFF6D6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="254" cy="356" r="3.5" fill="#784B0E" opacity="0.55"/>
 </svg>

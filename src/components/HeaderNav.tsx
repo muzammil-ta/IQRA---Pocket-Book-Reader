@@ -31,7 +31,7 @@ export function HeaderNav({
             onClick={() => onSelectTab('library')}
             className="font-serif-editorial text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 rounded-sm cursor-pointer"
           >
-            Vellum
+            IQRA Book Reader
           </button>
 
           {/* Zone 2: Clean single-line text nav links */}
@@ -76,8 +76,8 @@ export function HeaderNav({
 
       {/* Mobile Compact Header (non-sticky so fixed surface stays <= 15% of mobile viewport) */}
       <header className="md:hidden px-4 pt-safe pt-3 pb-2 flex items-center justify-between gap-2">
-        <span className="font-serif-editorial text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 whitespace-nowrap shrink-0">
-          Vellum
+        <span className="font-serif-editorial text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 whitespace-nowrap shrink-0">
+          IQRA Book Reader
         </span>
         <div className="flex items-center gap-1.5">
           <PWAInstallButton compact />

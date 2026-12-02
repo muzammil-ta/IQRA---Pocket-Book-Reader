@@ -15,12 +15,12 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png'],
         manifest: {
           id: '/',
-          name: 'Vellum — Pocket PDF & Book Reader',
-          short_name: 'Vellum',
+          name: 'IQRA Book Reader',
+          short_name: 'IQRA Reader',
           description:
             'Lightweight mobile-first reader to import PDFs and books from local storage, bookmark pages to resume where you left off, and read distraction-free with dark mode.',
-          theme_color: '#1D4ED8',
-          background_color: '#F8F8F7',
+          theme_color: '#0D1629',
+          background_color: '#0D1629',
           display: 'standalone',
           start_url: '/',
           scope: '/',

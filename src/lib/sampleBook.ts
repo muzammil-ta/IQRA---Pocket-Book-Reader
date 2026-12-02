@@ -68,8 +68,8 @@ function generateSamplePdfBytes(): Uint8Array {
         'Reading rarely happens in a single sitting. It lives in five-minute',
         'pauses on trains, quiet mornings before work, and late evenings.',
         '',
-        'Every time you turn a page in Vellum, your current position is',
-        'stored directly in your browser library. Even if you close the tab',
+        'Every time you turn a page in IQRA Book Reader, your current',
+        'position is stored directly in your browser library. Even if you',
         'or switch books, returning brings you straight back to this page.',
         '',
         'Explicit bookmarks serve a different purpose: they mark ideas worth',
@@ -128,7 +128,7 @@ function generateSamplePdfBytes(): Uint8Array {
   // Info dict
   const infoObjNum = 5 + pages.length * 2;
   objects.push(
-    `${infoObjNum} 0 obj\n<< /Title (The Elements of Quiet Reading) /Author (Vellum Press) >>\nendobj`
+    `${infoObjNum} 0 obj\n<< /Title (The Elements of Quiet Reading) /Author (IQRA Book Reader) >>\nendobj`
   );
 
   let pdf = '%PDF-1.4\n';

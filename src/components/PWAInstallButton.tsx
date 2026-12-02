@@ -48,7 +48,7 @@ export function PWAInstallButton({ compact = false }: { compact?: boolean }) {
             >
               <div className="flex items-center justify-between">
                 <h3 className="font-serif-editorial text-lg font-semibold text-zinc-900 dark:text-zinc-50">
-                  Install Vellum on iOS
+                  Install IQRA Book Reader
                 </h3>
                 <button
                   type="button"

@@ -1,6 +1,8 @@
 {
-  "name": "Vellum — Pocket PDF & Book Reader",
+  "name": "IQRA — Pocket Book Reader",
   "description": "Lightweight mobile-first reader to import PDFs and books from local storage, bookmark pages to resume where you left off, and read distraction-free with dark mode.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
